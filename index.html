@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c0c">
+  <meta name="description" content="Explore original game soundtracks, Final Fantasy reworks and electronic rock by composer Benjamin Antony James.">
+  <title>Benjamin Antony James | Game Soundtracks</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/signature.png" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="spotify" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><g fill="none" stroke="var(--spotify-inset, #101010)" stroke-linecap="round"><path d="M6.1 9.3c4.1-1.2 8.5-.9 12 .9" stroke-width="1.8"/><path d="M6.9 12.3c3.5-1 7.2-.6 10.3.9" stroke-width="1.6"/><path d="M7.6 15.2c2.9-.8 5.9-.5 8.5.8" stroke-width="1.45"/></g></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z" fill="currentColor"/></symbol>
+    <symbol id="youtube" viewBox="0 0 24 24"><path d="M21.1 7.1c-.3-1.3-1.1-1.8-2.4-2-3.4-.4-10-.4-13.4 0-1.3.2-2.1.7-2.4 2a24.9 24.9 0 0 0 0 9.8c.3 1.3 1.1 1.8 2.4 2 3.4.4 10 .4 13.4 0 1.3-.2 2.1-.7 2.4-2a24.9 24.9 0 0 0 0-9.8Z" fill="currentColor"/><path d="m10 8.8 5.35 3.2L10 15.2z" fill="var(--spotify-inset, #101010)"/></symbol>
+  </svg>
+  <a class="skip" href="#music">Skip to music</a>
+  <header class="masthead">
+    <div class="shell nav-inner">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#music" aria-current="location">Music</a>
+        <a href="#biography">Biography</a>
+        <a href="#releases">Releases</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="listening-links">
+        <a class="header-email" href="mailto:ben7731988@gmail.com">ben7731988@gmail.com</a>
+        <a href="https://open.spotify.com/artist/0uX6gYVsd9iYXAlnktEl8K" target="_blank" rel="noopener" aria-label="Benjamin Antony James on Spotify (opens in a new tab)">
+          <svg aria-hidden="true"><use href="#spotify"/></svg><span>Spotify</span>
+        </a>
+        <a href="https://www.youtube.com/@BenjaminAntonyJames" target="_blank" rel="noopener" aria-label="Benjamin Antony James on YouTube (opens in a new tab)">
+          <svg aria-hidden="true"><use href="#youtube"/></svg><span>YouTube</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-wave" src="assets/waveform.svg" alt="">
+      <h1 id="hero-title">
+        <img src="assets/signature.png" alt="Benjamin Antony James" width="2560" height="1119" fetchpriority="high">
+      </h1>
+      <p class="credit">Game soundtrack composer</p>
+      <a class="featured-recording" href="https://open.spotify.com/track/6sDgEgES7VXxcxfIBtEXvp" target="_blank" rel="noopener">
+        <span class="recording-title"><svg aria-hidden="true"><use href="#spotify"/></svg>Oblivion (Shiva's Theme)</span>
+        <span class="play-count">Over 1.4 million Spotify streams</span>
+      </a>
+    </section>
+
+    <section class="music section" id="music" aria-labelledby="music-title">
+      <div class="shell">
+        <div class="section-header">
+          <h2 id="music-title">Selected tracks</h2>
+          <label class="filter-select"><span class="sr-only">Filter tracks</span><select id="track-filter"><option value="all">All tracks</option><option value="score">Game scores</option><option value="rock">Electronic rock</option></select></label>
+        </div>
+        <p id="seek-help" class="seek-help">Tap or click anywhere on a waveform to play from that point.</p>
+        <ol class="tracks" aria-label="Portfolio tracks">
+          <li class="track recording" data-type="score">
+            <span class="number">01</span>
+            <img class="track-art" src="assets/divine-beast.webp" width="64" height="64" alt="">
+            <div class="track-name">
+              <details><summary><strong>The Divine Beast</strong></summary><p>The theme for the encounter with Lunar's divine beast in Echoes of Wonder.</p></details>
+              <small>RPG Boss Theme</small>
+            </div>
+            <audio controls preload="none" src="audio/the-divine-beast.mp3" aria-label="The Divine Beast"></audio>
+            <div class="transport" hidden>
+              <div class="timeline" style="--wave: url('audio/the-divine-beast.svg')">
+                <input type="range" aria-describedby="seek-help" min="0" max="246.465" step="0.1" value="0" aria-label="Seek in The Divine Beast">
+              </div>
+              <span class="clock"><span class="elapsed">0:00 / </span><span class="duration">4:06</span></span>
+              <button type="button" class="toggle" aria-label="Play The Divine Beast">
+                <svg class="play-icon" aria-hidden="true"><use href="#play"/></svg>
+                <svg class="pause-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+              </button>
+            </div>
+            <p class="playback-error" role="status" hidden>Playback unavailable. <a href="audio/the-divine-beast.mp3">Open The Divine Beast as an MP3</a></p>
+          </li>
+          <li class="track recording" data-type="score">
+            <span class="number">02</span>
+            <img class="track-art" src="assets/echo-wilds.webp" width="64" height="64" alt="">
+            <div class="track-name">
+              <details><summary><strong>Echo Wilds</strong></summary><p>An exploration theme for the Echo Wilds, the opening region of Echoes of Wonder.</p></details>
+              <small>RPG Open World Theme</small>
+            </div>
+            <audio controls preload="none" src="audio/echo-wilds.mp3" aria-label="Echo Wilds"></audio>
+            <div class="transport" hidden>
+              <div class="timeline" style="--wave: url('audio/echo-wilds.svg')">
+                <input type="range" aria-describedby="seek-help" min="0" max="202.815" step="0.1" value="0" aria-label="Seek in Echo Wilds">
+              </div>
+              <span class="clock"><span class="elapsed">0:00 / </span><span class="duration">3:22</span></span>
+              <button type="button" class="toggle" aria-label="Play Echo Wilds">
+                <svg class="play-icon" aria-hidden="true"><use href="#play"/></svg>
+                <svg class="pause-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+              </button>
+            </div>
+            <p class="playback-error" role="status" hidden>Playback unavailable. <a href="audio/echo-wilds.mp3">Open Echo Wilds as an MP3</a></p>
+          </li>
+          <li class="track recording" data-type="score">
+            <span class="number">03</span>
+            <img class="track-art" src="assets/sleeve-4.webp" width="64" height="64" alt="">
+            <div class="track-name">
+              <strong>That Little Seaside Town</strong>
+              <small>RPG Town Theme</small>
+            </div>
+            <audio controls preload="none" src="audio/that-little-seaside-town.mp3" aria-label="That Little Seaside Town"></audio>
+            <div class="transport" hidden>
+              <div class="timeline" style="--wave: url('audio/that-little-seaside-town.svg')">
+                <input type="range" aria-describedby="seek-help" min="0" max="180.480" step="0.1" value="0" aria-label="Seek in That Little Seaside Town">
+              </div>
+              <span class="clock"><span class="elapsed">0:00 / </span><span class="duration">3:00</span></span>
+              <button type="button" class="toggle" aria-label="Play That Little Seaside Town">
+                <svg class="play-icon" aria-hidden="true"><use href="#play"/></svg>
+                <svg class="pause-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+              </button>
+            </div>
+            <p class="playback-error" role="status" hidden>Playback unavailable. <a href="audio/that-little-seaside-town.mp3">Open That Little Seaside Town as an MP3</a></p>
+          </li>
+          <li class="track recording" data-type="score">
+            <span class="number">04</span>
+            <img class="track-art" src="assets/sleeve-5.webp" width="64" height="64" alt="">
+            <div class="track-name">
+              <strong>Eclipse</strong>
+              <small>RPG Antagonist Theme</small>
+            </div>
+            <audio controls preload="none" src="audio/eclipse.mp3" aria-label="Eclipse"></audio>
+            <div class="transport" hidden>
+              <div class="timeline" style="--wave: url('audio/eclipse.svg')">
+                <input type="range" aria-describedby="seek-help" min="0" max="135.576" step="0.1" value="0" aria-label="Seek in Eclipse">
+              </div>
+              <span class="clock"><span class="elapsed">0:00 / </span><span class="duration">2:15</span></span>
+              <button type="button" class="toggle" aria-label="Play Eclipse">
+                <svg class="play-icon" aria-hidden="true"><use href="#play"/></svg>
+                <svg class="pause-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+              </button>
+            </div>
+            <p class="playback-error" role="status" hidden>Playback unavailable. <a href="audio/eclipse.mp3">Open Eclipse as an MP3</a></p>
+          </li>
+          <li class="track" data-type="rock">
+            <a class="track-link" href="https://www.deezer.com/track/1426637872" target="_blank" rel="noopener" aria-label="Listen to I Can't Be the One on Deezer (opens in a new tab)"><span class="number">05</span><img class="track-art" src="artwork/solo-pestmeester-album.webp" width="64" height="64" alt=""><span class="track-name"><strong>I Can't Be the One</strong><small>Electronic Rock</small></span><span class="track-action listen"><span>Listen on Deezer</span><i class="play"><svg aria-hidden="true"><use href="#play"/></svg></i></span></a>
+          </li>
+        </ol>
+        <p class="sr-only" id="track-results" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="bio section" id="biography" aria-labelledby="bio-title">
+      <div class="shell bio-inner">
+        <img class="portrait" src="assets/benjamin-portrait.webp" width="1200" height="1200" alt="Benjamin Antony James" loading="lazy">
+        <div class="bio-copy">
+          <h2 id="bio-title">Biography</h2>
+          <p>I'm Benjamin Antony James, a composer, singer and guitarist. I write music for games, release records under my own name and play with Proud as Punch.</p>
+          <p>My arrangement of <a class="inline-track" href="https://open.spotify.com/track/6sDgEgES7VXxcxfIBtEXvp" target="_blank" rel="noopener">Oblivion (Shiva's Theme)</a> from <em>Final Fantasy XIV</em> has passed 1.4 million streams on Spotify. I've also reworked themes including "Dragonsong", "Endwalker" and "Dawntrail". I am writing soundtrack music for other projects.</p>
+          <a class="text-link" href="https://www.youtube.com/@BenjaminAntonyJames" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#youtube"/></svg>Explore my music on YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="releases section" id="releases" aria-labelledby="release-title">
+      <div class="shell">
+        <div class="section-header"><h2 id="release-title">Selected releases</h2></div>
+        <div class="album-grid">
+          <a class="album" href="https://open.spotify.com/album/4WtEFwGJ8IiznaAeZaZ4WW" target="_blank" rel="noopener">
+            <img src="artwork/solo-dawntrail-single.webp" width="500" height="500" loading="lazy" decoding="async" alt="">
+            <span class="album-title">Dawntrail</span>
+            <span class="album-year">2024</span>
+          </a>
+          <a class="album" href="https://open.spotify.com/album/6oBTOzN9Yu9FPN7t3wW5H9" target="_blank" rel="noopener">
+            <img src="artwork/solo-stuck-in-a-bad-rpg-single.webp" width="500" height="500" loading="lazy" decoding="async" alt="">
+            <span class="album-title">Stuck in a Bad RPG</span>
+            <span class="album-year">2023</span>
+          </a>
+          <a class="album" href="https://open.spotify.com/album/4nzUreV7zCrNRSZCUYMd44" target="_blank" rel="noopener">
+            <img src="artwork/solo-endwalker-single.webp" width="500" height="500" loading="lazy" decoding="async" alt="">
+            <span class="album-title">Endwalker</span>
+            <span class="album-year">2022</span>
+          </a>
+          <a class="album" href="https://open.spotify.com/album/3eUvhxAB6NvgKn9zyRyMnx" target="_blank" rel="noopener">
+            <img src="artwork/solo-final-fantasy-xiv-covers-dragonsong-single.webp" width="500" height="500" loading="lazy" decoding="async" alt="">
+            <span class="album-title">Dragonsong</span>
+            <span class="album-year">2017</span>
+          </a>
+          <a class="album" href="https://open.spotify.com/track/6sDgEgES7VXxcxfIBtEXvp" target="_blank" rel="noopener">
+            <img src="artwork/solo-final-fantasy-xiv-covers-oblivion-single.webp" width="500" height="500" loading="lazy" decoding="async" alt="">
+            <span class="album-title">Oblivion</span>
+            <span class="album-year">2015</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="shell">
+        <h2 id="contact-title">Soundtrack enquiries</h2>
+        <a href="mailto:ben7731988@gmail.com">ben7731988@gmail.com</a>
+        <div class="discord-contact">
+          <span>Discord</span>
+          <span id="discord-name">ben_tbh</span>
+          <button type="button" id="copy-discord" aria-label="Copy Discord username" hidden>Copy</button>
+        </div>
+        <p id="copy-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer"><div class="shell footer-inner"><span>&copy; Benjamin Antony James</span><div><a href="https://open.spotify.com/artist/0uX6gYVsd9iYXAlnktEl8K" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#spotify"/></svg>Spotify</a><a href="https://www.youtube.com/@BenjaminAntonyJames" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#youtube"/></svg>YouTube</a></div></div></footer>
+</body></html>
